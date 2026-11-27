@@ -1,0 +1,54 @@
+# Andy Product Skill - 产品决策操作系统
+
+> 🚀 Andy 的产品方法论整合系统 | 整合乔布斯、俞军、贝佐斯、马斯克等大师智慧的产品决策操作系统 | Product Decision-Making System
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/andy-product-skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-12
+
+## 这是什么
+
+快速开始#-3分钟快速上手 · 框架地图#-7大框架整合 · 智能路由#-智能场景路由 · 使用案例#-真实决策案例
+Andy Product Skill 是服务于 Freedom House（自由之屋） 框架的产品决策操作系统，整合了：
+- 7大产品/战略框架：俞军、乔布斯、贝佐斯、马斯克、CEO、毛泽东、研发训练
+- 4个开源仓库：经过实战验证的完整方法论
+- 智能场景路由：自动识别6类常见场景，推荐最佳框架组合
+- 使命对齐机制：确保每个决策服务于长期目标（多行星文明 / AI普惠 / 可持续能源）
+
+## 内容目录
+
+- 你是否遇到过这些问题？
+- 这是什么？
+- 7大框架整合
+- 智能场景路由
+- 3分钟快速上手
+- 真实决策案例
+- 生态整合
+- 设计理念
+- 适用场景
+- 服务于Freedom House框架
+- 贡献指南
+- 统计数据
+- 产品路线图
+- 相关资源
+- Star History
+- 开源协议
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：Andy Product Skill - 产品决策操作系统
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-12
+- 仓库：https://github.com/AIPMAndy/andy-product-skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/andy-product-skill/blob/main/llms.txt)
